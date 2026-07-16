@@ -2,6 +2,8 @@
 
 An interactive Galton board simulation that demonstrates how repeated binary decisions produce a binomial distribution—and how that distribution begins to resemble the familiar bell curve as more balls are dropped.
 
+View the live project here: [https://galton-board.netlify.app/](https://galton-board.netlify.app/)
+
 ## Why I Built It
 
 Normal distributions have come up repeatedly throughout my learning, whether in school statistics classes or through my own exploration. I understood the concept mathematically, but it often still felt abstract.
@@ -10,7 +12,7 @@ Building this project gave me a more tangible way to see the process unfold. Eac
 
 Watching that pattern form made the underlying probability feel much more intuitive than simply looking at a formula or static chart.
 
-## What the Simulation Demonstrates
+## Visualizing Statistical Patterns
 
 The project helps visualize several related ideas:
 
@@ -20,17 +22,6 @@ The project helps visualize several related ideas:
 - Increasingly stable patterns as the sample size grows
 
 The result is a simple example of how predictable statistical patterns can emerge from many unpredictable individual events.
-
-## Run the Project Locally
-
-```bash
-git clone <repository-url>
-cd app
-npm install
-npm run dev
-```
-
-Then open the local development URL shown in your terminal.
 
 ## Inspiration
 
