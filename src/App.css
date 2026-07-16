@@ -1,0 +1,25 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 0;
+  overflow: auto;
+  min-width: 800px;
+}
+
+.button {
+  font-size: 0.85rem;
+  padding: 0.25rem 0.75rem;
+  min-height: 30px;
+  border-radius: 8px;
+}
+.button:hover {
+  cursor: pointer;
+}
+
+.app > h1 {
+  font-size: 2rem;
+  color: var(--text);
+}

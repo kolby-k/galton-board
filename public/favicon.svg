@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Plinko board favicon</title>
+  <desc id="desc">A neon purple Plinko board with cyan pegs and a glowing magenta ball.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4b2bd6"/>
+      <stop offset="1" stop-color="#21106f"/>
+    </linearGradient>
+
+    <radialGradient id="ball" cx="40%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#ff5ff0"/>
+      <stop offset="0.45" stop-color="#ef08c8"/>
+      <stop offset="1" stop-color="#9c008f"/>
+    </radialGradient>
+
+    <linearGradient id="peg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4ffff"/>
+      <stop offset="1" stop-color="#9feeff"/>
+    </linearGradient>
+
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e8ff"/>
+      <stop offset="0.5" stop-color="#54f8ff"/>
+      <stop offset="1" stop-color="#00b9ff"/>
+    </linearGradient>
+
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="7" stdDeviation="3" flood-color="#10062f" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+
+  <rect width="256" height="256" rx="54" fill="url(#bg)"/>
+
+  <!-- subtle chute -->
+  <path d="M96 0h64l25 96H71z" fill="#1ee6ff" opacity="0.15"/>
+
+  <!-- side rails -->
+  <g filter="url(#softShadow)">
+    <rect x="22" y="43" width="72" height="16" rx="8" fill="url(#rail)"/>
+    <circle cx="22" cy="51" r="15" fill="#02dff0"/>
+    <circle cx="94" cy="51" r="15" fill="#02dff0"/>
+
+    <rect x="162" y="183" width="72" height="16" rx="8" fill="url(#rail)"/>
+    <circle cx="162" cy="191" r="15" fill="#02dff0"/>
+    <circle cx="234" cy="191" r="15" fill="#02dff0"/>
+  </g>
+
+  <!-- pegs -->
+  <g fill="url(#peg)" filter="url(#softShadow)">
+    <circle cx="184" cy="45" r="8"/>
+    <circle cx="216" cy="78" r="8"/>
+    <circle cx="63" cy="96" r="8"/>
+    <circle cx="185" cy="112" r="8"/>
+    <circle cx="37" cy="153" r="8"/>
+    <circle cx="79" cy="169" r="8"/>
+    <circle cx="198" cy="158" r="8"/>
+  </g>
+
+  <!-- ball shadow -->
+  <circle cx="131" cy="126" r="50" fill="#10052d" opacity="0.8" transform="translate(4 8)"/>
+
+  <!-- glowing ball -->
+  <circle cx="128" cy="120" r="50" fill="url(#ball)" filter="url(#glow)"/>
+  <circle cx="114" cy="103" r="14" fill="#ffffff" opacity="0.15"/>
+
+  <!-- bottom slot hint -->
+  <path d="M51 218v14h42v-14M107 218v14h42v-14M163 218v14h42v-14" fill="none" stroke="#59f7ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+</svg>

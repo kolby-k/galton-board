@@ -1,0 +1,162 @@
+.controls {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 0.5rem;
+}
+
+.speedButtons,
+.actionButtons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 0.5rem;
+  width: 400px;
+}
+
+.speedButtons {
+  padding-bottom: 2rem;
+}
+
+.speedButtons > button,
+.actionButtons > button {
+  flex: 1;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+  padding: 1rem;
+}
+.stat {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  font-size: 1rem;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  background: linear-gradient(var(--bg-secondary), var(--bg));
+  box-shadow: 2px 4px 10px 5px var(--drop-shadow);
+}
+.stat > p:first-child {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+.speedButton,
+.start,
+.pause,
+.reset {
+  background-color: #334155;
+  border: 1px solid transparent;
+  color: #ffffff;
+  font-weight: 600;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    transform 150ms ease;
+}
+.start,
+.pause,
+.reset {
+  height: 40px;
+  font-size: 1rem;
+}
+
+.speedButton:hover {
+  transform: translateY(-1px);
+}
+
+.speedButton:active,
+.start:active,
+.pause:active,
+.reset:active {
+  transform: translateY(1px);
+}
+/* Speed states */
+
+.active.slow {
+  background-color: #2563eb;
+  border-color: #1d4ed8;
+}
+
+.active.slow:hover {
+  background-color: #1d4ed8;
+  border-color: #1e40af;
+}
+
+.active.normal {
+  background-color: #0891b2;
+  border-color: #0e7490;
+}
+
+.active.normal:hover {
+  background-color: #0e7490;
+  border-color: #155e75;
+}
+
+.active.fast {
+  background-color: #ea580c;
+  border-color: #c2410c;
+}
+
+.active.fast:hover {
+  background-color: #c2410c;
+  border-color: #9a3412;
+}
+
+.active.fastest {
+  background-color: #dc2626;
+  border-color: #b91c1c;
+}
+
+.active.fastest:hover {
+  background-color: #b91c1c;
+  border-color: #991b1b;
+}
+
+/* Board controls */
+
+.start {
+  background-color: #15803d;
+  border-color: #166534;
+}
+
+.start:hover {
+  background-color: #166534;
+  border-color: #14532d;
+}
+
+.pause {
+  background-color: #d97706;
+  border-color: #b45309;
+}
+
+.pause:hover {
+  background-color: #b45309;
+  border-color: #92400e;
+}
+
+.reset {
+  background-color: #475569;
+  border-color: #334155;
+}
+
+.reset:hover {
+  background-color: #334155;
+  border-color: #1e293b;
+}
+
+.speedButton:focus-visible,
+.start:focus-visible,
+.pause:focus-visible,
+.reset:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}

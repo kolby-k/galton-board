@@ -1,0 +1,188 @@
+.board {
+  display: grid;
+  grid-template-rows: 100px 480px;
+  grid-template-columns: 100%;
+  gap: 1rem;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(var(--bg-secondary), var(--bg));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 2px 4px 20px 5px var(--drop-shadow);
+}
+
+.ballDrop {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-content: end;
+  flex-wrap: wrap;
+  flex-direction: row-reverse;
+  gap: 4px;
+
+  padding: 0.75rem;
+  margin: 0.5rem;
+  overflow: hidden;
+}
+
+.pegField {
+  position: relative;
+  width: 100%;
+  height: 480px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 32px;
+  gap: 24px;
+  align-items: center;
+}
+
+.peg {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: radial-gradient(
+    farthest-corner at 3px 2px,
+    #fff 20%,
+    #3e3e3e 50%,
+    #7c7c7c
+  );
+  box-shadow: 2px 2px 6px 2px #121212c0;
+}
+
+.ball,
+.idleBall,
+.activeBall {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: radial-gradient(
+    farthest-corner at 2px 1px,
+    #bdd0fe 5%,
+    var(--ball) 50%
+  );
+  flex-shrink: 0;
+}
+
+.ballLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  height: 480px;
+}
+.activeBall {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition-property: transform;
+  transition-timing-function: ease-in-out;
+  will-change: transform;
+  box-shadow: 2px 2px 20px 1px #72d7ff0d;
+}
+.results {
+  flex: 1;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 0.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.5rem;
+  width: 700px;
+  min-height: 200px;
+
+  position: relative;
+
+  background: linear-gradient(180deg, var(--bg-secondary), var(--bg));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 2px 4px 20px 5px var(--drop-shadow);
+}
+
+.slotResult {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem;
+}
+.slotResult:not:last-child {
+  border-right: 1px solid var(--border);
+}
+
+.barArea {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.bar {
+  width: 70%;
+  max-height: 100%;
+  box-sizing: border-box;
+
+  border: 1px solid rgb(25, 44, 149);
+  background: linear-gradient(rgb(0, 102, 255), var(--ball));
+  box-shadow: 2px 2px 10px 3px var(--drop-shadow);
+
+  text-align: center;
+  font-size: 0.6rem;
+  border-top-left-radius: 3px;
+  border-top-right-radius: 3px;
+  padding-top: 2px;
+}
+
+.slotLabel,
+.slotProbability {
+  flex-shrink: 0;
+  margin: 0;
+  color: var(--text);
+  margin-top: 0.1rem;
+}
+
+.slotLabel {
+  font-size: 0.85rem;
+  padding-bottom: 0.5rem;
+}
+
+.slotProbability {
+  font-size: 0.65rem;
+  font-weight: 300;
+  color: var(--text-secondary);
+}
+
+.resultContainer {
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: 200px 100px;
+  justify-items: center;
+}
+.tooltipSection {
+  width: 100%;
+  text-align: center;
+  padding-top: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.tooltipSection span {
+  display: flex;
+  align-items: center;
+  padding: 1rem 0;
+  justify-content: center;
+}
+
+.tooltipSection span p {
+  font-size: 0.95rem;
+  color: var(--text);
+  padding: 1rem;
+}

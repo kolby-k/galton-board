@@ -1,0 +1,71 @@
+:root {
+  --text: #ffffff;
+  --text-secondary: #cdcdcd;
+
+  --bg: #1d2335;
+  --bg-secondary: #232a3e;
+
+  --drop-shadow: #232a3e6a;
+
+  --peg: #000000;
+  --ball: #1351ee;
+
+  --border: #323232;
+
+  --button-active: #2573bc;
+  --button-text-active: #b6d9fb;
+
+  --radius: 8px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+}
+
+.root {
+  height: 100dvh;
+  overflow: auto;
+  position: relative;
+}
+
+pre {
+  text-wrap: wrap;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+hr {
+  margin-bottom: 1rem;
+  max-height: 1px;
+  min-width: 100px;
+}
+
+.text-main {
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.tooltip-icon {
+  font-size: 1rem;
+  border: none;
+  padding: 0.2rem;
+  width: 2rem;
+  height: 2rem;
+  color: var(--bg);
+  background-color: #00000034;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translateX(-120%);
+  border-radius: 99%;
+}
